@@ -41,3 +41,5 @@ R ← ⇌↻1 F
 # pattern: rbvgyo (6n - 1), except r slot is 6n, so add 1 back 
 # add one back at the 
 + 1 /+ - 1 × 6 ↘ ¯ ⊢ ⊚ > 0 ⇌ R R
+
+△ Logo
